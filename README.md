@@ -112,7 +112,7 @@ Then follow these steps:
 
 1. In the new folder, run `git init` and `git add -A`. A flake sees only the files that git tracks.
 2. Change the module path in `go.mod` and in the imports to your own.
-3. Run `nix develop`. It downloads the tools and installs the git hooks.
+3. Run `nix develop`. It installs the git hooks, and each tool downloads on its first use.
 4. Pin the template version of the copy with the command that `nix flake new` printed: `just template-pin <commit>`. ADR-0102 describes how a later template version reaches the project.
 5. Replace the sample service in `cmd/app` and `internal/` with your own packages.
 6. Rewrite this README for the project, with the sections that ADR-0001 sets for its kind of repo.

@@ -12,6 +12,10 @@ default:
 setup:
     nix develop --command go mod download
 
+# Fetch every tool of the dev shell now, before work offline. Otherwise each one is fetched on its first use
+tools-fetch: in-shell
+    tabkit-tools fetch
+
 # Run the app from source
 run: in-shell
     go run ./cmd/app
