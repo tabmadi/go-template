@@ -72,7 +72,8 @@ Open the folder in Zed, and run `direnv allow` once. Zed suggests its Nix extens
 │   ├── dprint.json   JSON, TOML, and YAML format rules
 │   ├── gitleaks.toml Secret scan rules
 │   ├── golangci.yml  The linter and formatter set
-│   └── rumdl.toml    Markdown rules
+│   ├── rumdl.toml    Markdown rules
+│   └── tabkit.toml   Prose rules, and the paths they skip
 ├── .github/          Issue forms, the CI workflow, Renovate, SECURITY.md, and CODE_OF_CONDUCT.md
 ├── .zed/             Zed project settings and tasks
 ├── cmd/app/          The entry point. It wires the parts together and stops the server on a signal
