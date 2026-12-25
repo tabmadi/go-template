@@ -61,7 +61,7 @@ Open the folder in Zed, and run `direnv allow` once. Zed suggests its Nix extens
 | `just lint` | Runs `lint-go`, `lint-md`, and `lint-secrets` |
 | `just test` | Runs the tests |
 | `just check` | Runs `lint` and `test`. Run it before you finish a change |
-| `just ci` | Runs `nix flake check`, exactly what CI runs: the package with its tests and every linter. The `pre-push` hook runs it too |
+| `just ci` | Runs `nix flake check`, the same command as CI: the package with its tests and every linter. The `pre-push` hook runs it too |
 
 ## Layout
 
